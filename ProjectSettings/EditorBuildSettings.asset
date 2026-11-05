@@ -5,4 +5,6 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes: []
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 50ca231babf47fc4ab0f665407a1ecf0, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 0ed27f803eff7774c9dc256d55820ab7, type: 2}
