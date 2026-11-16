@@ -1455,6 +1455,7 @@ GameObject:
   - component: {fileID: 416005975}
   - component: {fileID: 416005974}
   - component: {fileID: 416005973}
+  - component: {fileID: 416005976}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -1542,8 +1543,8 @@ Transform:
   m_GameObject: {fileID: 416005968}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.8, y: -0.23, z: 3.63}
-  m_LocalScale: {x: 2.075329, y: 2.212217, z: 1.6695}
+  m_LocalPosition: {x: -2.8, y: -1.6, z: 3.63}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1739,6 +1740,23 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &416005976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 416005968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b72c8558073c080428438c021dee0c5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  velocidadMinima: 5
+  rompeAlOtro: 0
+  divisiones: 2
+  fuerza: 0
+  tiempoVida: 4
 --- !u!1 &464121934
 GameObject:
   m_ObjectHideFlags: 0
