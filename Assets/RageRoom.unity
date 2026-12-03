@@ -3312,10 +3312,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   velocidadMinima: 3.5
   golpesParaRomper: 1
-  soloRomperConArmas: 0
+  soloRomperConArmas: 1
   rompeAlOtro: 0
-  divisiones: 2
-  fuerza: 3
+  divisiones: 1
+  fuerza: 2
   tiempoVida: 4
   sonidoGolpe: {fileID: 0}
   sonidoRotura: {fileID: 0}
